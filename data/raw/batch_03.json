@@ -1,0 +1,1913 @@
+{
+ "status": "REQUEST_SUCCEEDED",
+ "responseTime": 459,
+ "message": [
+  "No Data Available for Series ISUFIA53113030100 Year: 2016",
+  "No Data Available for Series ISUFIA53113030100 Year: 2017",
+  "No Data Available for Series ISUFIA53113030100 Year: 2020",
+  "No Data Available for Series ISUFIA53113030100 Year: 2022",
+  "No Data Available for Series ISUFIA53113030100 Year: 2024",
+  "No Data Available for Series ISUFIA53113031100 Year: 2016",
+  "No Data Available for Series ISUFIA53113031100 Year: 2017",
+  "No Data Available for Series ISUFIA53113031100 Year: 2020",
+  "No Data Available for Series ISUFIA53113031100 Year: 2022",
+  "No Data Available for Series ISUFIA53113031100 Year: 2024",
+  "No Data Available for Series ISUFIA53113032100 Year: 2016",
+  "No Data Available for Series ISUFIA53113032100 Year: 2017",
+  "No Data Available for Series ISUFIA53113032100 Year: 2020",
+  "No Data Available for Series ISUFIA53113032100 Year: 2022",
+  "No Data Available for Series ISUFIA53113032100 Year: 2024",
+  "No Data Available for Series ISUFIA53113033100 Year: 2016",
+  "No Data Available for Series ISUFIA53113033100 Year: 2017",
+  "No Data Available for Series ISUFIA53113033100 Year: 2019",
+  "No Data Available for Series ISUFIA53113033100 Year: 2020",
+  "No Data Available for Series ISUFIA53113033100 Year: 2021",
+  "No Data Available for Series ISUFIA53113033100 Year: 2022",
+  "No Data Available for Series ISUFIA53113033100 Year: 2023",
+  "No Data Available for Series ISUFIA53113033100 Year: 2024",
+  "No Data Available for Series ISUPBS56161281100 Year: 2016",
+  "No Data Available for Series ISUPBS56161281100 Year: 2017",
+  "No Data Available for Series ISUPBS56161281100 Year: 2018",
+  "No Data Available for Series ISUPBS56161281100 Year: 2019",
+  "No Data Available for Series ISUPBS56161281100 Year: 2020",
+  "No Data Available for Series ISUPBS56161281100 Year: 2021",
+  "No Data Available for Series ISUPBS56161281100 Year: 2022",
+  "No Data Available for Series ISUPBS56161281100 Year: 2023",
+  "No Data Available for Series ISUPBS56161281100 Year: 2024",
+  "No Data Available for Series ISUPBS56161281100 Year: 2025",
+  "No Data Available for Series ISUPBS561612E1100 Year: 2018",
+  "No Data Available for Series ISUPBS561612E1100 Year: 2020",
+  "No Data Available for Series ISUPBS56162081100 Year: 2018",
+  "No Data Available for Series ISUPBS56162081100 Year: 2019",
+  "No Data Available for Series ISUPBS56162081100 Year: 2020",
+  "No Data Available for Series ISUPBS56162081100 Year: 2021",
+  "No Data Available for Series ISUPBS56162081100 Year: 2022",
+  "No Data Available for Series ISUPBS56162081100 Year: 2023",
+  "No Data Available for Series ISUPBS56162081100 Year: 2024",
+  "No Data Available for Series ISUPBS56162081100 Year: 2025",
+  "No Data Available for Series ISUPBS561620Q1100 Year: 2021",
+  "No Data Available for Series ISUPBS56171030100 Year: 2020",
+  "No Data Available for Series ISUPBS56171081100 Year: 2016",
+  "No Data Available for Series ISUPBS56171081100 Year: 2018",
+  "No Data Available for Series ISUPBS56171081100 Year: 2020",
+  "No Data Available for Series ISUPBS56171081100 Year: 2021",
+  "No Data Available for Series ISUPBS56171081100 Year: 2022",
+  "No Data Available for Series ISUPBS56171081100 Year: 2023",
+  "No Data Available for Series ISUPBS56171081100 Year: 2024",
+  "No Data Available for Series ISUPBS56171081100 Year: 2025",
+  "No Data Available for Series ISUPBS561710E1100 Year: 2016",
+  "No Data Available for Series ISUPBS561710E1100 Year: 2018",
+  "No Data Available for Series ISUPBS561710K1100 Year: 2016",
+  "No Data Available for Series ISUPBS561710Q1100 Year: 2016",
+  "No Data Available for Series ISUPBS561710Q1100 Year: 2017",
+  "No Data Available for Series ISUPBS561710Q1100 Year: 2019",
+  "No Data Available for Series ISUPBS561710Q1100 Year: 2020",
+  "No Data Available for Series ISUPBS561710Q1100 Year: 2021",
+  "No Data Available for Series ISUPBS561710Q1100 Year: 2022",
+  "No Data Available for Series ISUPBS561710Q1100 Year: 2024"
+ ],
+ "Results": {
+  "series": [
+   {
+    "seriesID": "ISUPBS56171030100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "11.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "12.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "20.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "13.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "11.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "13.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "16.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "14.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "15.2",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56171081100",
+    "data": [
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "2.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "-",
+      "footnotes": [
+       {
+        "code": "C",
+        "text": "Less than 15 cases"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS561710E1100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "2.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "5.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "4.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "3.2",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS561710K1100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "6.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "3.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "3.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "4.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "3.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "3.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "4.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "5.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "5.0",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS561710Q1100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "4.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56161231100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "1.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56161232100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "0.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.8",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56161233100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "0.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.6",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56161230100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "6.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "5.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "5.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "5.0",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "6.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "13.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "8.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "4.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "5.0",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "5.9",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56161281100",
+    "data": []
+   },
+   {
+    "seriesID": "ISUPBS561612E1100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.2",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS561612K1100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.0",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.6",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS561612Q1100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "1.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.6",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56162031100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.2",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56162032100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "0.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.0",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56162033100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.5",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56162030100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "13.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "18.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "19.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "13.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "20.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "20.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "19.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "19.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "18.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "20.3",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS56162081100",
+    "data": [
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "-",
+      "footnotes": [
+       {
+        "code": "C",
+        "text": "Less than 15 cases"
+       }
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "-",
+      "footnotes": [
+       {
+        "code": "C",
+        "text": "Less than 15 cases"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS561620E1100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "1.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.0",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.0",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.3",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.3",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS561620K1100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "1.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "4.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.9",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUPBS561620Q1100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "2.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2024",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.8",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2022",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2020",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2017",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.9",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2016",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.3",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUFIA53113031100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "3.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.6",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "3.1",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUFIA53113032100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "0.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.0",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "1.7",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "2.1",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUFIA53113033100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "0.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "0.9",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "ISUFIA53113030100",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "periodName": "Annual",
+      "latest": "true",
+      "value": "53.0",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2023",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "33.4",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2021",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "53.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2019",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "40.5",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2018",
+      "period": "A01",
+      "periodName": "Annual",
+      "value": "33.3",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

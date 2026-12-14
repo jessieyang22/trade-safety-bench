@@ -1,0 +1,22 @@
+{
+ "verticals": 25,
+ "with_size_1_10_published": 15,
+ "median_ratio_1_10_to_all": 0.52,
+ "verticals_ratio_below_0_75": 13,
+ "median_clean_years_10_emp": 14.5,
+ "median_max_yoy_swing_pct": 25.0,
+ "ny_vs_us": {
+  "all_private": [
+   2.06,
+   2.48
+  ],
+  "construction": [
+   1.66,
+   2.28
+  ],
+  "specialty_trades": [
+   1.9,
+   2.48
+  ]
+ }
+}

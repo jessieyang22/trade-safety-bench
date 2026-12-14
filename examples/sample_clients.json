@@ -1,0 +1,17 @@
+{
+ "_note": "Hypothetical accounts for illustration only. Not real businesses, not Fernstone clients.",
+ "clients": [
+  {"name": "Example A: 8-person roofer, New York, 3 clean years", "vertical": "roofing", "employees": 8, "state": "NY",
+   "years": [{"year": 2023, "hours": 16000, "recordables": 0}, {"year": 2024, "hours": 16000, "recordables": 0},
+             {"year": 2025, "hours": 16000, "recordables": 0}]},
+  {"name": "Example B: 40-person landscaper, 2 cases in 3 years", "vertical": "landscaping", "employees": 40,
+   "years": [{"year": 2023, "hours": 80000, "recordables": 1, "dart_cases": 1}, {"year": 2024, "hours": 80000, "recordables": 0},
+             {"year": 2025, "hours": 80000, "recordables": 1, "dart_cases": 0}]},
+  {"name": "Example C: 120-guard security firm, 0 cases in 3 years", "vertical": "security_guards", "employees": 120,
+   "years": [{"year": 2023, "hours": 240000, "recordables": 0}, {"year": 2024, "hours": 240000, "recordables": 0},
+             {"year": 2025, "hours": 240000, "recordables": 0}]},
+  {"name": "Example D: 25-person plumbing shop, 6 cases in 3 years", "vertical": "plumbing_hvac", "employees": 25, "state": "NY",
+   "years": [{"year": 2023, "hours": 50000, "recordables": 2, "dart_cases": 1}, {"year": 2024, "hours": 50000, "recordables": 2, "dart_cases": 2},
+             {"year": 2025, "hours": 50000, "recordables": 2, "dart_cases": 1}]}
+ ]
+}
